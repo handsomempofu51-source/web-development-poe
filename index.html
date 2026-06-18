@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laundry Express</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Laundry Express</h1>
+    <p>Fast, Reliable & Affordable Laundry Services</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="products_services.html">Products & Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <img src="IMAGESS/OIP.webp"
+         alt="Laundry Express professional laundry services"
+         class="hero-image">
+
+    <h2>Welcome to Laundry Express</h2>
+
+    <p>
+        We provide fast, reliable and affordable laundry services for individuals and businesses.
+    </p>
+
+    <!-- JavaScript Date & Time Display -->
+    <h3>Current Date and Time</h3>
+    <p id="dateTime"></p>
+
+    <iframe width="280" height="200"
+        src="https://www.youtube.com/embed/F0dmzlSYMeY?si=Lo-GX1VT8QhXRe4r"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe>
+
+</div>
+
+<footer>
+    <p>© 2026 Laundry Express. All Rights Reserved.</p>
+</footer>
+
+<!-- JavaScript -->
+<script>
+function updateDateTime() {
+    const now = new Date();
+
+    document.getElementById("dateTime").innerHTML =
+        now.toLocaleDateString() + " | " +
+        now.toLocaleTimeString();
+}
+
+updateDateTime();
+setInterval(updateDateTime, 1000);
+</script>
+
+</body>
+</html>
